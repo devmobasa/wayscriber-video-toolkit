@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wayscriber Video"
+  short_description: "Capture and render polished Wayscriber demos"
+  default_prompt: "Use $wayscriber-video to produce and verify a Wayscriber feature demo video."

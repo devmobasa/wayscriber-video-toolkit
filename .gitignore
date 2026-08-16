@@ -1,0 +1,17 @@
+# Disposable render and test output
+.video-work/
+test-output/
+*.tmp
+
+# Raw recordings and generated media do not belong in this repository.
+*.avi
+*.gif
+*.m4a
+*.mkv
+*.mov
+*.mp3
+*.mp4
+*.png
+*.wav
+*.webm
+*.webp
